@@ -15,5 +15,5 @@ jobs:
   release:
     uses: popamp/apt/.github/workflows/addon-release.yml@main
     with:
-      min-popamp: "0.7.0"
+      min-popamp: "1.4.0"
     secrets: inherit

@@ -7,15 +7,21 @@ the sound's spectrum, each leaving a trail that rises and fades. The
 colours drift slowly, so the picture keeps changing on a monitor left
 running.
 
-It is also the example of a visual plug-in. `src/lib.rs` is the two calls,
-`api_version` and `scene`, described in
+Its one setting, Bars, draws each bar as a solid line (Lines, the default)
+or cut into boxes as tall as the bar is wide, with rounded corners and a
+small gap between them (Boxes). It is on the plug-in's page in
+Preferences.
+
+It is also the example of a visual plug-in, settings included.
+`src/lib.rs` is the two calls, `api_version` and `scene` (which reads the
+setting from the plug-in's configuration), described in
 [popamp-plugin-api](https://github.com/popamp/popamp-plugin-api);
 the `.wgsl` files are the shaders. The plug-in says what to draw and the
 player makes every GPU call, so it needs no permissions.
 
 ## Install
 
-You need Popamp Plus 0.7.0 or newer. From
+You need Popamp Plus 1.4.0 or newer. From
 [apt.popamp.app](https://apt.popamp.app):
 
 ```sh

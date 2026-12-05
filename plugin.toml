@@ -1,6 +1,14 @@
 id = "spectrum"
 name = "Spectrum"
-version = "1.0.0"
-api = "1.0"
+version = "1.1.0"
+api = "1.2"
+min_popamp = "1.4.0"
 kind = "visual"
 description = "Bars of the sound's spectrum, leaving a trail that rises and fades while the colours slowly drift."
+
+[[setting]]
+key = "bars"
+label = "Bars"
+type = "choice"
+options = ["Lines", "Boxes"]
+default = "Lines"
