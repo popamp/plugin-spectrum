@@ -21,7 +21,7 @@ player makes every GPU call, so it needs no permissions.
 
 ## Install
 
-You need Popamp Plus 1.4.0 or newer. From
+You need Popamp Plus 1.6.0 or newer. From
 [apt.popamp.app](https://apt.popamp.app):
 
 ```sh

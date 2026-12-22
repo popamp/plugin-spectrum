@@ -1,8 +1,8 @@
 id = "spectrum"
 name = "Spectrum"
-version = "1.1.0"
-api = "1.2"
-min_popamp = "1.4.0"
+version = "2.0.0"
+api = "2.0"
+min_popamp = "1.6.0"
 kind = "visual"
 description = "Bars of the sound's spectrum, leaving a trail that rises and fades while the colours slowly drift."
 
